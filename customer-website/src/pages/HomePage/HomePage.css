@@ -1,0 +1,15 @@
+.home-page__status {
+  width: 100vw;
+  height: 100vh;
+  height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f0f0f;
+  color: var(--text);
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+}
+
+.home-page__status--error {
+  color: #e07856;
+}

@@ -1,0 +1,77 @@
+.specials-list-page {
+  flex: 1;
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.specials-list-page__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.specials-list-page__account {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.specials-list-page__account button {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.specials-list-page__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.specials-list-page__search {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.specials-list-page__search input,
+.specials-list-page__search select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 0.9rem;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.specials-list-page__search button {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.specials-list-page__new-button {
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  background-color: var(--accent);
+  color: #ffffff;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.specials-list-page__error {
+  color: #c0392b;
+  margin-bottom: 1rem;
+}

@@ -1,0 +1,16 @@
+.special-edit-page {
+  flex: 1;
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.special-edit-page__back {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.special-edit-page__error {
+  color: #c0392b;
+}

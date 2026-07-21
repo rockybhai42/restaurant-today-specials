@@ -1,0 +1,142 @@
+.signage {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: #0f0f0f;
+}
+
+.signage--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.signage__media {
+  position: absolute;
+  inset: 0;
+  opacity: 1;
+  transition: opacity 600ms ease;
+}
+
+.signage__media.is-transitioning {
+  opacity: 0;
+}
+
+.signage__background {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  max-width: none;
+}
+
+.signage__background--fallback {
+  background: radial-gradient(circle at 50% 40%, #241b0f 0%, #0f0f0f 70%);
+}
+
+.signage__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.35) 50%,
+    rgba(0, 0, 0, 0.8) 100%
+  );
+  pointer-events: none;
+}
+
+.signage__info {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: clamp(2rem, 6vw, 5rem);
+  opacity: 1;
+  transition: opacity 600ms ease;
+}
+
+.signage__info.is-transitioning {
+  opacity: 0;
+}
+
+.signage__info-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  animation: signage-slide-up 600ms ease both;
+}
+
+.signage__badge {
+  display: inline-block;
+  padding: 0.4rem 1.1rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  font-family: var(--sans);
+  font-size: clamp(0.85rem, 1.2vw, 1.1rem);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+}
+
+.signage__title {
+  font-size: clamp(2.75rem, 7vw, 6.5rem);
+  line-height: 1.05;
+  color: #ffffff;
+  max-width: 20ch;
+}
+
+.signage__dish {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.signage__price {
+  display: inline-block;
+  padding: 0.5rem 1.75rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #0f0f0f;
+  font-family: var(--sans);
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-weight: 700;
+}
+
+.signage__description {
+  margin: 0.25rem 0 0;
+  max-width: 60ch;
+  font-size: clamp(1rem, 1.8vw, 1.4rem);
+  line-height: 1.5;
+  color: #e8e8e8;
+}
+
+.signage__preloader {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+@keyframes signage-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
